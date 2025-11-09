@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+*.log
+*.env
+*.DS_Store
+
+# Virtual environment
+venv/
+.env/
+
+# Test cache
+.coverage
+htmlcov/
+.cache/
+.pytest_cache/
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.swp
